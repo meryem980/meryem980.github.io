@@ -540,8 +540,6 @@ footer{padding:22px var(--gut) 30px;display:flex;justify-content:space-between;f
     <div class="sub rv"><h3><span class="fr">Pubs animées</span><span class="en">Animated ads</span></h3><p><span class="fr">Cinq vidéos verticales en motion design publiées sur les réseaux : la mascotte, le quiz, le tour de la plateforme, en darija et en français. Survolez pour lancer, cliquez pour le son.</span><span class="en">Five vertical motion-design videos published on social media: the mascot, the quiz, the platform tour, in Darija and French. Hover to play, click for sound.</span></p></div>
     <div class="reels rv" id="ads"></div>
 
-    <div class="sub rv"><h3>Reels</h3><p><span class="fr">Reels courts pour faire connaître la marque auprès des élèves et des parents.</span><span class="en">Short reels to build awareness among students and parents.</span></p></div>
-    <div class="reels rv" id="reels2"></div>
   </div>
 </section>
 
@@ -648,7 +646,7 @@ function reels(id,list){ var el=document.getElementById(id); el.innerHTML=list.m
     if(matchMedia('(hover:hover)').matches){ c.addEventListener('mouseenter',on); c.addEventListener('mouseleave',off) }
     c.addEventListener('click',function(){ off(); openLb(list.map(function(r){ return {v:'vid/'+r[0]+'.mp4',p:'vid/'+r[0]+'.jpg',c:r} }),+c.dataset.i) });
     c.addEventListener('keydown',function(e){ if(e.key==='Enter') c.click() }); }); }
-reels('reels',REELS); reels('ads',[['sc-hibou','Pub mascotte · le hibou','Mascot ad · the owl'],['sc-tour','Tour de la plateforme · tuteur IA','Platform tour · AI tutor'],['sc-excuses',"Pas d'excuses · cours courts",'No excuses · short lessons'],['sc-defi','Le défi · quiz de maths','The challenge · maths quiz'],['sc-mzyana','Mzyana / Waera · anime','Mzyana / Waera · anime']]); reels('reels2',[['sc-reel','Reel · Résultats des élèves','Reel · Student results']]);
+reels('reels',REELS); reels('ads',[['sc-hibou','Pub mascotte · le hibou','Mascot ad · the owl'],['sc-tour','Tour de la plateforme · tuteur IA','Platform tour · AI tutor'],['sc-excuses',"Pas d'excuses · cours courts",'No excuses · short lessons'],['sc-defi','Le défi · quiz de maths','The challenge · maths quiz'],['sc-mzyana','Mzyana / Waera · anime','Mzyana / Waera · anime']]);
 
 /* lightbox */
 var lb=document.getElementById('lb'), lbM=lb.querySelector('.lb-m'), lbC=lb.querySelector('.lb-cap'), items=[], cur=0;
