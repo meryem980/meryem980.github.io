@@ -176,6 +176,7 @@ h2 i{font-style:italic;color:var(--acc)}
 .case-h h2{font-size:clamp(36px,4.6vw,64px)}
 .case-h .lg{width:170px;height:70px;border-radius:14px;background:#fff;display:grid;place-items:center;padding:10px;border:1px solid var(--line)}
 .case-h .lg img{max-height:46px;max-width:100%;width:auto}
+.case-h .lg.dk{background:#141218;border-color:#141218}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:clamp(40px,6vw,70px)}
 .fact{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
 .fact .mono{display:block;margin-bottom:8px;color:var(--acc)}
@@ -420,6 +421,7 @@ html.intro-on,html.intro-on body{overflow:hidden}
       <li><a href="#parcours"><span class="fr">Parcours</span><span class="en">Experience</span></a></li>
       <li><a href="#ccl">CCL</a></li>
       <li><a href="#schoolaris">Schoolaris</a></li>
+      <li><a href="#blokk">Le Blokk</a></li>
       <li><a href="#outils"><span class="fr">Outils &amp; formation</span><span class="en">Toolkit &amp; education</span></a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -637,9 +639,24 @@ html.intro-on,html.intro-on body{overflow:hidden}
 
 
 <!-- OUTILS -->
+<!-- CASE 3 : LE BLOKK -->
+<section class="case" id="blokk">
+  <div class="wrap">
+    <div class="sh rv"><div class="k"><b>05</b><span class="mono"><span class="fr">Étude de cas 3 · événementiel</span><span class="en">Case study 3 · events</span></span></div>
+      <div class="case-h"><h2>Le Blokk · <i><span class="fr">dîner-spectacle</span><span class="en">dinner show</span></i></h2><span class="lg dk"><img src="img/logo-blokk.png" alt="Le Blokk"></span></div></div>
+    <div class="facts">
+      <div class="fact rv"><span class="mono"><span class="fr">Le contexte</span><span class="en">Context</span></span><p><span class="fr">Le Blokk est un dîner-spectacle à Marrakech : chanteurs, danseurs et numéros live pendant le dîner. Les réseaux servent surtout à remplir les soirées à thème, comme Noël ou Halloween.</span><span class="en">Le Blokk is a dinner show in Marrakech: singers, dancers and live acts during dinner. Social media is mainly used to fill the themed nights, such as Christmas or Halloween.</span></p></div>
+      <div class="fact rv"><span class="mono"><span class="fr">Ce que j'ai fait</span><span class="en">What I did</span></span><ul><li><span class="fr">Le concept de chaque vidéo : la pub du dîner-spectacle, l'invitation de Noël, la soirée Halloween</span><span class="en">The concept of each video: the dinner show ad, the Christmas invitation, the Halloween night</span></li><li><span class="fr">Les briefs et les scripts : le message, l'ordre des scènes, les textes à l'écran</span><span class="en">The briefs and scripts: the message, the order of scenes, the on-screen text</span></li><li><span class="fr">Le choix des moments à montrer : le show, la danse, les invités</span><span class="en">Choosing what to show: the show, the dancing, the guests</span></li></ul></div>
+      <div class="fact cr rv"><span class="mono"><span class="fr">Crédits</span><span class="en">Credits</span></span><p><span class="fr">Les concepts, les briefs et les scripts sont de moi. Le montage et le motion design ont été réalisés par Ziad Kharbouch.</span><span class="en">The concepts, briefs and scripts are mine. Editing and motion design by Ziad Kharbouch.</span></p></div>
+    </div>
+    <div class="sub rv"><h3><span class="fr">Trois vidéos, trois soirées</span><span class="en">Three videos, three nights</span></h3><p><span class="fr">Une vidéo par occasion, au format vertical pour les Reels et les Stories. Survolez pour lancer, cliquez pour voir avec le son.</span><span class="en">One video per occasion, vertical for Reels and Stories. Hover to play, click to watch with sound.</span></p></div>
+    <div class="reels rv" id="reels3"></div>
+  </div>
+</section>
+
 <section id="outils" style="border-top:1px solid var(--line)">
   <div class="wrap">
-    <div class="sh rv"><div class="k"><b>05</b><span class="mono"><span class="fr">Outils &amp; formation</span><span class="en">Toolkit &amp; education</span></span></div><div><h2><span class="fr">Ce que j'utilise <i>au quotidien</i></span><span class="en">What I use <i>every day</i></span></h2></div></div>
+    <div class="sh rv"><div class="k"><b>06</b><span class="mono"><span class="fr">Outils &amp; formation</span><span class="en">Toolkit &amp; education</span></span></div><div><h2><span class="fr">Ce que j'utilise <i>au quotidien</i></span><span class="en">What I use <i>every day</i></span></h2></div></div>
     <div class="tools">
       <div class="tg rv"><span class="mono"><span class="fr">Réseaux sociaux, création &amp; organisation</span><span class="en">Social media, design &amp; organisation</span></span><ul id="t1"></ul></div>
       <div class="tg rv"><span class="mono"><span class="fr">Intelligence artificielle</span><span class="en">Artificial intelligence</span></span><ul id="t2"></ul></div>
@@ -738,7 +755,7 @@ function reels(id,list){ var el=document.getElementById(id); el.innerHTML=list.m
     if(matchMedia('(hover:hover)').matches){ c.addEventListener('mouseenter',on); c.addEventListener('mouseleave',off) }
     c.addEventListener('click',function(){ off(); openLb(list.map(function(r){ return {v:'vid/'+r[0]+'.mp4',p:'vid/'+r[0]+'.jpg',c:r} }),+c.dataset.i) });
     c.addEventListener('keydown',function(e){ if(e.key==='Enter') c.click() }); }); }
-reels('reels',REELS); reels('ads',[['sc-hibou','Pub mascotte · le hibou','Mascot ad · the owl'],['sc-tour','Tour de la plateforme · tuteur IA','Platform tour · AI tutor'],['sc-excuses',"Pas d'excuses · cours courts",'No excuses · short lessons'],['sc-defi','Le défi · quiz de maths','The challenge · maths quiz'],['sc-mzyana','Mzyana / Waera · anime','Mzyana / Waera · anime']]);
+reels('reels',REELS); reels('reels3',[['blokk-show','Pub · le dîner-spectacle','Ad · the dinner show'],['blokk-noel','Noël · l’invitation','Christmas · the invitation'],['blokk-halloween','Halloween · la soirée','Halloween · the night']]); reels('ads',[['sc-hibou','Pub mascotte · le hibou','Mascot ad · the owl'],['sc-tour','Tour de la plateforme · tuteur IA','Platform tour · AI tutor'],['sc-excuses',"Pas d'excuses · cours courts",'No excuses · short lessons'],['sc-defi','Le défi · quiz de maths','The challenge · maths quiz'],['sc-mzyana','Mzyana / Waera · anime','Mzyana / Waera · anime']]);
 
 /* lightbox */
 var lb=document.getElementById('lb'), lbM=lb.querySelector('.lb-m'), lbC=lb.querySelector('.lb-cap'), items=[], cur=0;
